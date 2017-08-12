@@ -10,8 +10,8 @@
 <p><a href="https://ioliu.cn" style="display: inline-block; padding: 10px 20px; border-radius: 4px; background-color: #3090e4; color: #fff; text-decoration: none;">马上查看</a></p>
 ```
 
-# Valine 初始化
-设置`Valine`的`notify`为`true`即可打开邮件提醒。
+# 初始化`Valine`
+设置`Valine`的`notify`为`true`即可打开邮件提醒。v1.1.4-rc以后的版本支持。
 > **注**：发送次数过多，可能会暂时被Leancloud 屏蔽邮件发送功能
 ```html
 <script src="//cdn1.lncld.net/static/js/3.0.4/av-min.js"></script>
