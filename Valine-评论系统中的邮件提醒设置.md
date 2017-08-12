@@ -11,7 +11,7 @@
 ```
 
 # 初始化`Valine`
-设置`Valine`的`notify`为`true`即可打开邮件提醒。v1.1.4-rc以后的版本支持。
+设置`Valine`的`notify`为`true`即可打开邮件提醒。`v1.1.4-rc`以后的版本支持。
 > **注**：发送次数过多，可能会暂时被Leancloud 屏蔽邮件发送功能
 ```html
 <script src="//cdn1.lncld.net/static/js/3.0.4/av-min.js"></script>
