@@ -1,1 +1,2 @@
-Welcome to the Valine wiki!
+# Navigation
+1. [更新日志 Changelog](./Changelog)
