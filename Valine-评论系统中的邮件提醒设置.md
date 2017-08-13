@@ -1,7 +1,7 @@
 # 设置`Leancloud`
-进入`Leancloud`>选择你的评论所存放的`应用`>设置>邮件模板，按下图设置好`用于重置密码的邮件主题`>然后`保存`:  
-![](https://ws1.sinaimg.cn/large/006qRazegy1fih4tkvrg9j311y0eb769.jpg)
-[如果看不到图片请点击这里](https://ws1.sinaimg.cn/large/006qRazegy1fih4tkvrg9j311y0eb769.jpg)
+进入`Leancloud`>选择你的评论所存放的`应用`>设置>`邮件模板`，按下图设置好`用于重置密码的邮件主题`>然后`保存`:  
+![](https://ws1.sinaimg.cn/large/006qRazegy1fiht7mk8cqj311y0di0uj.jpg)
+[如果看不到图片请点击这里](https://ws1.sinaimg.cn/large/006qRazegy1fiht7mk8cqj311y0di0uj.jpg)
 > **注**：请注意修改链接为你的`博客`或者`网站首页`。
 ```html
 <p>Hi, {{username}}</p>
