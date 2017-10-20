@@ -18,7 +18,7 @@
     app_id: '-',
     app_key: '-',
     placeholder: 'ヾﾉ≧∀≦)o来啊，快活啊!',
-    path: window.location.pathname,
-    avatar:'' // 1.1.7 新增(mm/identicon/monsterid/wavatar/retro/'')
+    path: window.location.pathname, // v1.1.5新增，非必填，默认window.location.pathname，可选填window.location.href
+    avatar:'' // 1.1.7新增(mm/identicon/monsterid/wavatar/retro/'')
 }
 ```
