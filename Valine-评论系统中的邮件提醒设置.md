@@ -19,10 +19,9 @@
 ```js
 //
 var valine = new Valine({
-    av: AV,
+    el: '.comment',
     notify: true, // 邮件提醒!!!
     verify: true, // 验证码
-    el: '.comment',
     app_id: 'your appid',
     app_key: 'your appkey',
     placeholder: 'ヾﾉ≧∀≦)o来啊，快活啊!'
